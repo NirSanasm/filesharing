@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+
+pydantic[email]
+python-dotenv
+redis
+celery
+loguru
+python-jose
+passlib[bcrypt]
+pytest 
+httpx
+pydantic-settings
